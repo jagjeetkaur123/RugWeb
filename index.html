@@ -152,34 +152,7 @@
           </ul>
         </div>
 
-        <div class="service-sidebar" id="serviceSidebar">
-          <div class="service-callout">
-            <a class="callout-btn" href="#enquiry">Book Now</a>
-          </div>
-          <h3>Additional Services</h3>
-          <div class="service-grid-wide">
-            <div class="service-block">
-              <h4>Cleaning Services</h4>
-              <ul>
-                <li>House Cleaning</li>
-                <li>Office Cleaning</li>
-                <li>Carpet Steam Cleaning</li>
-                <li>Rug Cleaning</li>
-                <li>End-of-Lease Cleaning</li>
-              </ul>
-            </div>
-            <div class="service-block">
-              <h4>Carpet Installation</h4>
-              <ul>
-                <li>Wall-to-wall carpet fitting</li>
-                <li>Carpet replacement</li>
-                <li>Underlay installation</li>
-                <li>Measuring &amp; consultation</li>
-              </ul>
-            </div>
-          </div>
-          <a href="#enquiry" class="cleaning-btn">Request Service</a>
-        </div>
+        
       </section>
 
       <section id="order" class="checkout">
@@ -306,7 +279,9 @@
           <p>Ask us about styles, sizes, materials, delivery, or custom rug requests.</p>
         </div>
 
-        <form class="enquiry-form" id="generalEnquiryForm" novalidate>
+        <form class="enquiry-form" id="generalEnquiryForm" action="https://formsubmit.co/jagk09688@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New enquiry from rug website" />
+          <input type="hidden" name="_captcha" value="false" />
           <label>
             Your Name
             <input type="text" name="name" placeholder="Full name" required />
@@ -803,10 +778,10 @@
             return;
           }
 
-          enquiryMessage.textContent = 'Thank you! We will reply to your enquiry shortly.';
+          enquiryMessage.textContent = 'Sending your enquiry...';
           enquiryMessage.className = 'form-message success';
           enquiryMessage.style.display = 'block';
-          this.reset();
+          this.submit();
         });
       }
 
